@@ -40,7 +40,7 @@
     "restfuncs-common": "^3.2",
     "express": "^4.17.13",
     "express-session": "^1.17.3",
-    "underscore": "^1.13.3",
+    "underscore": "^1.13.8",
     "typescript-rtti": "^0.9.6",
     "reflect-metadata": "^0.1.13",
     "@brillout/json-serializer": "^0.5.3",
